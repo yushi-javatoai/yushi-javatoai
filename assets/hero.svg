@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 720" width="1600" height="720" role="img" aria-label="羽师：7 年 Java 后端，把 AI Agent 做成能落地的产品">
+  <defs>
+    <linearGradient id="hero-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0F14"/>
+      <stop offset="1" stop-color="#06090D"/>
+    </linearGradient>
+    <radialGradient id="hero-glow" cx="0.74" cy="0.46" r="0.52">
+      <stop offset="0" stop-color="#2EE6A8" stop-opacity="0.17"/>
+      <stop offset="0.55" stop-color="#2EE6A8" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#2EE6A8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-vignette" cx="0.5" cy="0.5" r="0.78">
+      <stop offset="0.62" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.5"/>
+    </radialGradient>
+    <linearGradient id="trail" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2EE6A8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2EE6A8" stop-opacity="0.55"/>
+    </linearGradient>
+    <pattern id="hero-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.032" stroke-width="1"/>
+    </pattern>
+    <filter id="node-glow" x="-120%" y="-120%" width="340%" height="340%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.04"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="720" fill="url(#hero-bg)"/>
+  <rect width="1600" height="720" fill="url(#hero-grid)"/>
+  <rect width="1600" height="720" fill="url(#hero-glow)"/>
+  <rect width="1600" height="720" filter="url(#grain)"/>
+
+  <!-- agent constellation -->
+  <g fill="none" stroke="#2EE6A8">
+    <circle cx="1210" cy="352" r="248" stroke-opacity="0.07"/>
+    <circle cx="1210" cy="352" r="322" stroke-opacity="0.04" stroke-dasharray="3 9"/>
+    <path d="M1065 300 Q1130 250 1190 225" stroke-opacity="0.35" stroke-width="1.2"/>
+    <path d="M1190 225 Q1280 225 1345 270" stroke-opacity="0.35" stroke-width="1.2"/>
+    <path d="M1345 270 Q1395 330 1405 395" stroke-opacity="0.3" stroke-width="1.2"/>
+    <path d="M1405 395 Q1350 450 1250 470" stroke-opacity="0.3" stroke-width="1.2"/>
+    <path d="M1250 470 Q1150 470 1090 430" stroke-opacity="0.3" stroke-width="1.2"/>
+    <path d="M1090 430 Q1055 370 1065 300" stroke-opacity="0.35" stroke-width="1.2"/>
+    <path d="M1065 300 Q1200 140 1405 395" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="2 6"/>
+    <path d="M1190 225 Q1420 220 1468 340" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 6"/>
+  </g>
+  <path d="M700 404 C 850 356, 975 378, 1088 430" fill="none" stroke="url(#trail)" stroke-width="1.6"/>
+  <path d="M726 330 C 880 258, 1020 232, 1188 226" fill="none" stroke="url(#trail)" stroke-width="1.2" stroke-opacity="0.8"/>
+
+  <g filter="url(#node-glow)">
+    <circle cx="1065" cy="300" r="4.5" fill="#2EE6A8" fill-opacity="0.9"/>
+    <circle cx="1190" cy="225" r="6" fill="#0A0F14" stroke="#2EE6A8" stroke-width="1.6"/>
+    <circle cx="1345" cy="270" r="5" fill="#2EE6A8" fill-opacity="0.75"/>
+    <circle cx="1405" cy="395" r="4" fill="#2EE6A8" fill-opacity="0.6"/>
+    <circle cx="1250" cy="470" r="7" fill="#0A0F14" stroke="#2EE6A8" stroke-width="1.8"/>
+    <circle cx="1090" cy="430" r="4.5" fill="#2EE6A8" fill-opacity="0.85"/>
+    <circle cx="1468" cy="340" r="3" fill="#2EE6A8" fill-opacity="0.45"/>
+  </g>
+
+  <!-- headline -->
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',sans-serif">
+    <text x="120" y="198" font-size="13" letter-spacing="9" fill="#7E929B">YUSHI · JAVATOAI</text>
+
+    <text x="120" y="292" font-size="56" font-weight="700" fill="#EAF4F3">7 年 Java 后端，</text>
+    <text x="120" y="366" font-size="56" font-weight="700" fill="#EAF4F3">把 <tspan fill="#2EE6A8">AI Agent</tspan> 做成</text>
+    <text x="120" y="440" font-size="56" font-weight="700" fill="#EAF4F3">能落地的产品。</text>
+
+    <rect x="120" y="472" width="56" height="3" fill="#2EE6A8" fill-opacity="0.9"/>
+
+    <text x="120" y="512" font-size="16" fill="#8CA0AA">Backend engineer shipping AI agents that actually land.</text>
+    <text x="120" y="566" font-size="11.5" letter-spacing="3" fill="#5E6F78">7 YRS JAVA · SPRING · RAG · AGENT</text>
+  </g>
+
+  <text x="1480" y="676" font-size="12.5" letter-spacing="3" text-anchor="end" fill="#64757F" font-family="'PingFang SC','Microsoft YaHei',sans-serif">GUANGZHOU · SINCE 2021</text>
+
+  <rect width="1600" height="720" fill="url(#hero-vignette)"/>
+</svg>

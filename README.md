@@ -1,117 +1,96 @@
-### Hi there, I'm [羽师] 👋
+<!--
+  维护提示
+  1. 三个数据徽章为静态值（核对于 2026-12-01），Star / 粉丝数量变化后请手动更新下面的徽章链接。
+  2. 标有 TODO 的位置为待补内容，用公众号二维码原图替换 assets/wechat-qr-placeholder.svg 时记得同步修改 alt。
+  3. 视觉素材有两套，改 src 即可切换：assets/*-ai.jpg 为 AI 生成插画（当前使用），assets/*.svg 为纯矢量版（文字排版更明确，可作回退）。
+-->
 
-<!-- 可选：添加打字效果或标语 -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E9FFF&center=true&vCenter=true&width=435&lines=Java+Developer+%E2%86%92+AI+Agent+Builder;7%2B+years+of+coding+experience;CSDN+Quality+Blogger" alt="Typing SVG" />
-</p>
+<img src="assets/hero-ai.jpg" alt="羽师：7 年 Java 后端，把 AI Agent 做成能落地的产品" width="100%">
 
----
+我是羽师，7 年 Java 后端工程师。从 Spring 生态的高并发与微服务出发，现在把 RAG、Agent 工作流做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
 
-## 👨‍💻 About Me
+[![Total Stars](https://img.shields.io/badge/Total%20Stars-38-2EE6A8?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
+[![Followers](https://img.shields.io/badge/Followers-11-4C8BF5?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=followers)
+[![Public Repos](https://img.shields.io/badge/Public%20Repos-14-8B949E?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
 
-- 🔭 资深Java 后端开发（7 年经验），现专注于 **AI Agent 应用开发**。
-- 🌱 正在深入探索 **LangChain、Qwen-Agent、LangGraph** 等智能体框架，以及 **RAG、向量数据库、Prompt Engineering、MCP Protocol、RerankModel** 技术。
-- ✍️ **CSDN全站热榜Top1常驻嘉宾**，专注AI Agent前沿分享，官方认证优质创作者，累计发布 [300+] 篇技术文章，总阅读量 [30] 万+，热爱分享与交流。
-- 💬 欢迎与我探讨 Java 高并发、微服务架构、AI Agent 落地场景。
-- 📫 如何联系我：微信 **javatoai17819112191**（添加请备注“xxx平台添加”） | [CSDN 博客](https://blog.csdn.net/zxc18344522713)
+## 最近在做：《企业级 RAG 知识库项目实战》
 
----
+以 Java 为主栈，把 RAG 知识库从文档解析、切分、向量化、重排，一路做到接入 Agent 工作流，目标是一套企业敢直接上线的落地方案。系列连载更新在 CSDN，也同步到公众号【玩AI的羽师】。
 
-## 🏆 Competition Honors & Certifications
-阿里云天池官方认证・大数据竞赛优秀成绩，在二手车价格预测、资金流入流出预测两项赛事中均超越官方 Baseline，验证算法建模与数据分析实战能力
+[CSDN 专栏](https://yushi-javatoai.blog.csdn.net) · [公众号预告](#一起交流)
 
-<p align="center">
-  <details>
-  <summary><strong>点击查看阿里云天池竞赛认证</strong></summary>
-  <img src="./image/阿里云认证打码.png" alt="阿里云天池竞赛认证证书" width="400" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
-  </details>
-</p>
+<!-- TODO: 把上面的 CSDN 链接换成《企业级RAG知识库项目实战》专栏的真实链接 -->
 
----
+## 开源项目
 
-## 🛠️ Tech Stack
+[![agnes-harness-source-analysis](assets/cover-agnes-ai.jpg)](https://github.com/yushi-javatoai/agnes-harness-source-analysis)
 
-#### ☕ Java Ecosystem
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-![Seata](https://img.shields.io/badge/Seata-FF6600?style=for-the-badge&logo=seata&logoColor=white)
+**agnes-harness-source-analysis** — Agnes Harness 源码分析站点：70 个包、12 个核心模块、5 条关键流程的可追溯架构地图。React 18 + Vite + antd 6 + React Flow。
 
-#### 🤖 AI & Agent
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-7047A8?style=for-the-badge&logo=llamaindex&logoColor=white)
-![AutoGen](https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF6F00?style=for-the-badge&logo=crewai&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-3B8FCC?style=for-the-badge&logo=chromadb&logoColor=white)
-![Weaviate](https://img.shields.io/badge/Weaviate-2C6BED?style=for-the-badge&logo=weaviate&logoColor=white)
+[打开项目 →](https://github.com/yushi-javatoai/agnes-harness-source-analysis) · TypeScript · 17 ★
 
-#### 🧰 Tools & Others
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<!-- TODO: 封面替换为项目真实截图 -->
 
----
+[![ai-web-ppt-maker](assets/cover-webppt-ai.jpg)](https://github.com/yushi-javatoai/ai-web-ppt-maker)
 
-## 🚀 Featured Projects
+**ai-web-ppt-maker** — AI 网页 PPT 生成器：粘贴长文案，AI 流式拆解为多页网页 PPT，支持全屏演示、键盘翻页、多套主题与独立 HTML 导出。
 
-#### 🤖 [项目名称一：AI 客服助手]  
-基于 LangChain + FastAPI + ChromaDB 实现的智能客服问答机器人，支持多轮对话和文档问答。  
-**技术栈**：Python、LangChain、ChromaDB、OpenAI API、FastAPI  
-🔗 [GitHub 仓库](链接) | [Demo 视频/链接] (可选)
+[打开项目 →](https://github.com/yushi-javatoai/ai-web-ppt-maker) · JavaScript · 4 ★
 
-#### ⚙️ [项目名称二：Java 转 AI Agent 实战教程]  
-结合 Java 与 Python 的混合架构项目，演示如何将传统 Java 服务接入 AI Agent 能力。  
-**技术栈**：Java、Spring Boot、Python、gRPC、LangChain  
-🔗 [GitHub 仓库](链接)
+<!-- TODO: 封面替换为项目真实截图 -->
 
-#### 📝 [项目名称三：CSDN 博客助手]  
-自动将 Markdown 文章格式化并发布到 CSDN 的小工具，支持图片转存、标签推荐。  
-**技术栈**：Python、Requests、Markdown 解析  
-🔗 [GitHub 仓库](链接)
+[![yushi-ai-ppt-generator](assets/cover-pptgen-ai.jpg)](https://github.com/yushi-javatoai/yushi-ai-ppt-generator)
 
-*(更多项目请访问我的 [Repositories](https://github.com/[你的用户名]?tab=repositories))*  
+**yushi-ai-ppt-generator** — AI 驱动的演示页生成实验，从一句话生成整套 PPT 的路线探索。
 
----
+[打开项目 →](https://github.com/yushi-javatoai/yushi-ai-ppt-generator) · 2 ★
 
-## 📕 Latest Blog Posts (CSDN)
+<!-- TODO: 补充更具体的一句话介绍和技术栈，并把封面替换为真实截图 -->
 
-<!-- 这里可以手动更新，或者使用 GitHub Action 自动抓取 RSS 展示最新文章 -->
-- [【AI Agent 实战】用 LangChain 搭建第一个智能体](链接)  
-- [从 Java 到 AI Agent：我的转型心路与技术路线](链接)  
-- [Spring Boot 整合 OpenAI API 实现智能问答](链接)  
-- [向量数据库选型指南：Chroma vs Weaviate vs Qdrant](链接)  
+更多项目见 [Repositories](https://github.com/yushi-javatoai?tab=repositories)。
 
-👉 [访问我的 CSDN 主页]([https://blog.csdn.net/zxc18344522713])
+## 技术栈
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?style=flat&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apache-kafka&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0E8A63?style=flat)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-## 📊 GitHub Stats
+## 写作
+
+**CSDN 300+ 篇 · 30 万+ 阅读**，全站热榜常驻，腾讯云专家博主。写 AI Agent 落地、RAG 实战和 Java 转 AI 的技术路径。
+
+[阅读 CSDN 博客 →](https://yushi-javatoai.blog.csdn.net)
+
+## 荣誉
+
+<details>
+<summary><strong>阿里云天池 · 大数据竞赛认证（点击展开）</strong></summary>
+
+<br>
+
+在二手车价格预测、资金流入流出预测两项赛事中均超越官方 Baseline，验证了算法建模与数据分析的实战能力。
+
+<img src="assets/aliyun-cert.png" alt="阿里云天池竞赛认证证书" width="420">
+
+</details>
+
+## 一起交流
 
 <p align="center">
-  <img height="150em" src="https://github-readme-stats.vercel.app/api?username=[你的用户名]&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-  <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[你的用户名]&layout=compact&theme=radical" />
+  <img src="assets/wechat-qr-placeholder.svg" alt="公众号【玩AI的羽师】二维码，图片待补充" width="180">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=[你的用户名]&theme=radical" alt="GitHub Streak" />
-</p>
+**公众号【玩AI的羽师】**：微信扫码，或微信搜一搜「玩AI的羽师」。
 
----
+- [CSDN 博客](https://yushi-javatoai.blog.csdn.net)
+- [Qoder 站点](https://yushi-coding-7anq5v82xzf.qoder.zone)
+- 微信：`javatoai17819112191`（添加请备注「GitHub」）
 
-## 📫 Let's Connect
-
-<p align="center">
-  <a href="[你的CSDN博客链接]"><img src="https://img.shields.io/badge/CSDN-博主-CF5E4A?style=for-the-badge&logo=csdn&logoColor=white" /></a>
-  <a href="mailto:[你的邮箱]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="[你的领英/掘金/知乎链接]"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
----
-
-⭐️ From [[你的用户名]](https://github.com/[你的用户名])
+<!-- TODO: 用公众号二维码原图替换 assets/wechat-qr-placeholder.svg -->
