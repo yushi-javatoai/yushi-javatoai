@@ -1,10 +1,11 @@
 <!--
   维护提示
   1. 三个数据徽章为静态值（核对于 2026-12-01），Star / 粉丝数量变化后请手动更新下面的徽章链接。
-  2. 视觉素材有两套，改 src 即可切换：assets/*-ai.jpg 为 AI 生成插画（当前使用），assets/*.svg 为纯矢量版（文字排版更明确，可作回退）。
+  2. 视觉素材：当前四张配图来自 MemeCub，后续换成项目真实截图时覆盖 assets/hero-photo.jpg、cover-agnes.jpg、cover-webppt.jpg、cover-pptgen.jpg 同名文件即可，README 无需改动。
+  3. 另有一套纯矢量版素材（assets/*.svg），改 src 可回退。
 -->
 
-<img src="assets/hero-ai.jpg" alt="羽师：7 年 Java 后端，把 AI Agent 做成能落地的产品" width="100%">
+<img src="assets/hero-photo.jpg" alt="羽师：7 年 Java 后端，把 AI Agent 做成能落地的产品" width="100%">
 
 我是羽师，7 年 Java 后端工程师。从 Spring 生态的高并发与微服务出发，现在把 RAG、Agent 工作流做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
 
@@ -22,7 +23,7 @@
 
 ## 开源项目
 
-[![agnes-harness-source-analysis](assets/cover-agnes-ai.jpg)](https://github.com/yushi-javatoai/agnes-harness-source-analysis)
+[![agnes-harness-source-analysis](assets/cover-agnes.jpg)](https://github.com/yushi-javatoai/agnes-harness-source-analysis)
 
 **agnes-harness-source-analysis** — Agnes Harness 源码分析站点：70 个包、12 个核心模块、5 条关键流程的可追溯架构地图。React 18 + Vite + antd 6 + React Flow。
 
@@ -30,7 +31,7 @@
 
 <!-- TODO: 封面替换为项目真实截图 -->
 
-[![ai-web-ppt-maker](assets/cover-webppt-ai.jpg)](https://github.com/yushi-javatoai/ai-web-ppt-maker)
+[![ai-web-ppt-maker](assets/cover-webppt.jpg)](https://github.com/yushi-javatoai/ai-web-ppt-maker)
 
 **ai-web-ppt-maker** — AI 网页 PPT 生成器：粘贴长文案，AI 流式拆解为多页网页 PPT，支持全屏演示、键盘翻页、多套主题与独立 HTML 导出。
 
@@ -38,7 +39,7 @@
 
 <!-- TODO: 封面替换为项目真实截图 -->
 
-[![yushi-ai-ppt-generator](assets/cover-pptgen-ai.jpg)](https://github.com/yushi-javatoai/yushi-ai-ppt-generator)
+[![yushi-ai-ppt-generator](assets/cover-pptgen.jpg)](https://github.com/yushi-javatoai/yushi-ai-ppt-generator)
 
 **yushi-ai-ppt-generator** — AI 驱动的演示页生成实验，从一句话生成整套 PPT 的路线探索。
 
@@ -91,3 +92,5 @@
 - [CSDN 博客](https://yushi-javatoai.blog.csdn.net)
 - [Qoder 站点](https://yushi-coding-7anq5v82xzf.qoder.zone)
 - 微信：`javatoai17819112191`（添加请备注「GitHub」）
+
+<sub>配图素材来自 <a href="https://memecub.com">MemeCub</a>；首图 “cd reflection” by Ben Mortimer Photography，CC BY 2.0。项目封面待替换为真实截图。</sub>
