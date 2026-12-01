@@ -1,8 +1,7 @@
 <!--
   维护提示
   1. 三个数据徽章为静态值（核对于 2026-12-01），Star / 粉丝数量变化后请手动更新下面的徽章链接。
-  2. 标有 TODO 的位置为待补内容，用公众号二维码原图替换 assets/wechat-qr-placeholder.svg 时记得同步修改 alt。
-  3. 视觉素材有两套，改 src 即可切换：assets/*-ai.jpg 为 AI 生成插画（当前使用），assets/*.svg 为纯矢量版（文字排版更明确，可作回退）。
+  2. 视觉素材有两套，改 src 即可切换：assets/*-ai.jpg 为 AI 生成插画（当前使用），assets/*.svg 为纯矢量版（文字排版更明确，可作回退）。
 -->
 
 <img src="assets/hero-ai.jpg" alt="羽师：7 年 Java 后端，把 AI Agent 做成能落地的产品" width="100%">
@@ -84,7 +83,7 @@
 ## 一起交流
 
 <p align="center">
-  <img src="assets/wechat-qr-placeholder.svg" alt="公众号【玩AI的羽师】二维码，图片待补充" width="180">
+  <img src="assets/wechat-qr.png" alt="微信扫码关注公众号【玩AI的羽师】" width="440">
 </p>
 
 **公众号【玩AI的羽师】**：微信扫码，或微信搜一搜「玩AI的羽师」。
@@ -92,5 +91,3 @@
 - [CSDN 博客](https://yushi-javatoai.blog.csdn.net)
 - [Qoder 站点](https://yushi-coding-7anq5v82xzf.qoder.zone)
 - 微信：`javatoai17819112191`（添加请备注「GitHub」）
-
-<!-- TODO: 用公众号二维码原图替换 assets/wechat-qr-placeholder.svg -->
