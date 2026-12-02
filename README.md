@@ -11,7 +11,7 @@
 
 ### 资深 AI Agent 工程师
 
-### 7 年 Java 后端，专注企业级 RAG 与 Agent 工作流落地
+### 5 年 Java 后端 · 3 年 AI Agent 全栈，专注企业级 RAG 与 Agent 工作流落地
 
 [![Blog](https://img.shields.io/badge/Blog-CSDN-D9271E?style=for-the-badge&logo=rss&logoColor=white)](https://yushi-javatoai.blog.csdn.net)
 [![WeChat](https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E7%8E%A9AI%E7%9A%84%E7%BE%BD%E5%B8%88-07C160?style=for-the-badge&logo=wechat&logoColor=white)](https://github.com/yushi-javatoai/yushi-javatoai#一起交流)
@@ -39,6 +39,21 @@
 [CSDN 专栏](https://yushi-javatoai.blog.csdn.net) · [公众号预告](#一起交流)
 
 <!-- TODO: 把上面的 CSDN 链接换成《企业级RAG知识库项目实战》专栏的真实链接 -->
+
+## 简历
+
+**定位**：5 年 Java 后端 + 3 年 AI Agent 全栈，从大模型底层原理到企业级工程落地，全链路打通。
+
+| 方向 | 能力 |
+| --- | --- |
+| 数学基础 | 向量空间与余弦相似度、矩阵与线性变换、梯度、概率与交叉熵 |
+| 神经网络 | 神经元与激活函数、损失函数、Softmax、梯度下降与优化器、反向传播 |
+| NLP 演进 | N-gram、词向量、前馈语言模型、RNN、LSTM |
+| Transformer | 注意力与多头注意力、编码器 / 解码器结构、Tokenizer、残差连接与 LayerNorm |
+| 训练与推理 | 预训练、SFT、强化学习、KV Cache、稀疏注意力、FlashAttention、MoE、模型蒸馏 |
+| 工程落地 | RAG 检索增强、Agent 工作流编排、向量检索与重排、Java / Spring 高并发服务 |
+
+**学习履历**：完整学完《AI 大模型学习：从向量到 Transformer》30 课 + 2 篇附录（[课程](https://www.xuanyuancode.com/ai-llm)）。不是背名词，而是从「向量」出发，亲手把梯度、词向量、RNN、注意力机制一路推导到 Transformer 与 MoE，每个技术都走了一遍「为什么被发明」的过程。
 
 ## 开源项目
 

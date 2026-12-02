@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-label="羽师 YUSHI 资深 AI Agent 工程师">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-label="羽师 YUSHI · 资深 AI Agent 工程师">
   <defs>
     <linearGradient id="b-bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#05080F"/>
@@ -13,6 +13,11 @@
       <stop offset="0" stop-color="#2EE6A8" stop-opacity="0.35"/>
       <stop offset="1" stop-color="#2EE6A8" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="b-sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
     <mask id="b-wave">
       <rect width="1600" height="400" fill="#fff"/>
       <path d="M0 336 C 170 312 300 292 470 300 C 660 309 760 340 960 338 C 1160 336 1290 300 1450 296 C 1520 294 1565 300 1600 306 L1600 400 L0 400 Z" fill="#000"/>
@@ -24,20 +29,36 @@
     </filter>
   </defs>
 
+  <style>
+    .fade-up { animation: b-fade-up .9s cubic-bezier(.2,.7,.3,1) both; }
+    .d1 { animation-delay: .1s; }
+    .d2 { animation-delay: .55s; }
+    .d3 { animation-delay: .85s; }
+    .grow { animation: b-grow .8s .45s cubic-bezier(.2,.7,.3,1) both; transform-box: fill-box; transform-origin: center; }
+    .glow { animation: b-pulse 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .sweep { animation: b-sweep 9s ease-in-out infinite; }
+    @keyframes b-fade-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes b-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes b-pulse { 0%, 100% { opacity: .7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.07); } }
+    @keyframes b-sweep { 0%, 62% { transform: translateX(-420px); } 100% { transform: translateX(1680px); } }
+    @media (prefers-reduced-motion: reduce) { .fade-up, .grow, .glow, .sweep { animation: none !important; } }
+  </style>
+
   <g mask="url(#b-wave)">
     <rect width="1600" height="400" fill="url(#b-bg)"/>
     <rect width="1600" height="400" fill="url(#b-grid)"/>
-    <ellipse cx="1180" cy="90" rx="520" ry="300" fill="url(#b-glow)"/>
+    <ellipse class="glow" cx="1180" cy="90" rx="520" ry="300" fill="url(#b-glow)"/>
+    <rect class="sweep" x="0" y="-120" width="260" height="640" fill="url(#b-sweep)" transform="rotate(18 130 200)"/>
     <rect width="1600" height="400" filter="url(#b-grain)"/>
   </g>
 
-  <text x="800" y="168" text-anchor="middle" fill="#F8FAFC"
+  <text class="fade-up d1" x="800" y="168" text-anchor="middle" fill="#F8FAFC"
         font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,-apple-system,sans-serif"
         font-size="80" font-weight="700" letter-spacing="2">羽师 · YUSHI</text>
 
-  <rect x="700" y="196" width="200" height="3" rx="1.5" fill="#2EE6A8"/>
+  <rect class="grow" x="700" y="196" width="200" height="3" rx="1.5" fill="#2EE6A8"/>
 
-  <text x="800" y="256" text-anchor="middle" fill="#E8FFF6" fill-opacity="0.92"
+  <text class="fade-up d3" x="800" y="256" text-anchor="middle" fill="#E8FFF6" fill-opacity="0.92"
         font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,-apple-system,sans-serif"
-        font-size="28" font-weight="500" letter-spacing="3">资深 AI Agent 工程师 · Java 后端 · RAG 落地</text>
+        font-size="28" font-weight="500" letter-spacing="3">5 年 Java 后端 · 3 年 AI Agent 全栈</text>
 </svg>
