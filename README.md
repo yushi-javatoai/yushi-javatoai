@@ -1,7 +1,7 @@
 <!--
   维护提示
-  1. 三个数据徽章为静态值（核对于 2026-12-01），Star / 粉丝数量变化后请手动更新下面的徽章链接。
-  2. 顶部横幅为动图 assets/banner.gif（960×208，42 帧，约 1.3MB）；三张项目封面来自 MemeCub，后续换成真实截图时覆盖 cover-agnes.jpg、cover-webppt.jpg、cover-pptgen.jpg 同名文件即可，README 无需改动。
+  1. 三个数据徽章为静态值（核对于 2026-12-02），Star / 粉丝数量变化后请手动更新下面的徽章链接；开源项目表格里的 Star 徽章是动态的，无需维护。
+  2. 顶部横幅为动图 assets/banner.gif（960×208，42 帧，约 1.3MB），替换同名文件即可换图。
   3. 另有一套纯矢量版素材（assets/*.svg），改 src 可回退。
 -->
 
@@ -28,9 +28,9 @@
 
 我是羽师，从 Spring 生态的高并发与微服务出发，现在把 RAG、Agent 工作流做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
 
-[![Total Stars](https://img.shields.io/badge/Total%20Stars-38-2EE6A8?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
-[![Followers](https://img.shields.io/badge/Followers-11-4C8BF5?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=followers)
-[![Public Repos](https://img.shields.io/badge/Public%20Repos-14-8B949E?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
+[![Total Stars](https://img.shields.io/badge/Total%20Stars-67-2EE6A8?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
+[![Followers](https://img.shields.io/badge/Followers-41-4C8BF5?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=followers)
+[![Public Repos](https://img.shields.io/badge/Public%20Repos-13-8B949E?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
 
 ## 最近在做：《企业级 RAG 知识库项目实战》
 
@@ -57,29 +57,10 @@
 
 ## 开源项目
 
-[![agnes-harness-source-analysis](assets/cover-agnes.jpg)](https://github.com/yushi-javatoai/agnes-harness-source-analysis)
-
-**agnes-harness-source-analysis** — Agnes Harness 源码分析站点：70 个包、12 个核心模块、5 条关键流程的可追溯架构地图。React 18 + Vite + antd 6 + React Flow。
-
-[打开项目 →](https://github.com/yushi-javatoai/agnes-harness-source-analysis) · TypeScript · 17 ★
-
-<!-- TODO: 封面替换为项目真实截图 -->
-
-[![ai-web-ppt-maker](assets/cover-webppt.jpg)](https://github.com/yushi-javatoai/ai-web-ppt-maker)
-
-**ai-web-ppt-maker** — AI 网页 PPT 生成器：粘贴长文案，AI 流式拆解为多页网页 PPT，支持全屏演示、键盘翻页、多套主题与独立 HTML 导出。
-
-[打开项目 →](https://github.com/yushi-javatoai/ai-web-ppt-maker) · JavaScript · 4 ★
-
-<!-- TODO: 封面替换为项目真实截图 -->
-
-[![yushi-ai-ppt-generator](assets/cover-pptgen.jpg)](https://github.com/yushi-javatoai/yushi-ai-ppt-generator)
-
-**yushi-ai-ppt-generator** — AI 驱动的演示页生成实验，从一句话生成整套 PPT 的路线探索。
-
-[打开项目 →](https://github.com/yushi-javatoai/yushi-ai-ppt-generator) · 2 ★
-
-<!-- TODO: 补充更具体的一句话介绍和技术栈，并把封面替换为真实截图 -->
+| 项目 | Star | 简介 |
+| --- | --- | --- |
+| [**agnes-harness-source-analysis**](https://github.com/yushi-javatoai/agnes-harness-source-analysis) | [![Stars](https://img.shields.io/github/stars/yushi-javatoai/agnes-harness-source-analysis?style=flat&color=1F2328&label=%E2%98%85)](https://github.com/yushi-javatoai/agnes-harness-source-analysis) | Agnes Harness 源码分析站点：70 个包、12 个核心模块、5 条关键流程的可追溯架构地图。React 18 + Vite + antd 6 + React Flow · TypeScript |
+| [**ai-web-ppt-maker**](https://github.com/yushi-javatoai/ai-web-ppt-maker) | [![Stars](https://img.shields.io/github/stars/yushi-javatoai/ai-web-ppt-maker?style=flat&color=1F2328&label=%E2%98%85)](https://github.com/yushi-javatoai/ai-web-ppt-maker) | AI 网页 PPT 生成器：把长文案流式拆解成多页网页 PPT，支持全屏演示、键盘翻页、多套主题与独立 HTML 导出 · JavaScript |
 
 更多项目见 [Repositories](https://github.com/yushi-javatoai?tab=repositories)。
 
@@ -138,4 +119,3 @@
 - [Qoder 站点](https://yushi-coding-7anq5v82xzf.qoder.zone)
 - 微信：`javatoai17819112191`（添加请备注「GitHub」）
 
-<sub>项目封面素材来自 <a href="https://memecub.com">MemeCub</a>，待替换为项目真实截图。</sub>
