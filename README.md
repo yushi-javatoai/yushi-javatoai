@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" alt="羽师 YUSHI · 资深 AI Agent 工程师" width="100%" />
+<img src="assets/banner.svg?v=2" alt="羽师 YUSHI · 资深 AI Agent 工程师" width="100%" />
 
 ### 资深 AI Agent 工程师
 
