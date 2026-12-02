@@ -1,13 +1,13 @@
 <!--
   维护提示
   1. 三个数据徽章为静态值（核对于 2026-12-01），Star / 粉丝数量变化后请手动更新下面的徽章链接。
-  2. 顶部横幅为自绘矢量图 assets/banner.svg（不依赖第三方图床）；三张项目封面来自 MemeCub，后续换成真实截图时覆盖 cover-agnes.jpg、cover-webppt.jpg、cover-pptgen.jpg 同名文件即可，README 无需改动。
+  2. 顶部横幅为动图 assets/banner.gif（960×208，42 帧，约 1.3MB）；三张项目封面来自 MemeCub，后续换成真实截图时覆盖 cover-agnes.jpg、cover-webppt.jpg、cover-pptgen.jpg 同名文件即可，README 无需改动。
   3. 另有一套纯矢量版素材（assets/*.svg），改 src 可回退。
 -->
 
 <div align="center">
 
-<img src="assets/banner.svg?v=3" alt="羽师 YUSHI · 资深 AI Agent 工程师" width="100%" />
+<img src="assets/banner.gif" alt="羽师 YUSHI · AI Agent Engineer · Java Backend · RAG" width="100%" />
 
 ### 资深 AI Agent 工程师
 
