@@ -1,6 +1,6 @@
 <!--
   维护提示
-  1. 三个数据徽章为静态值（核对于 2026-12-02），Star / 粉丝数量变化后请手动更新下面的徽章链接；开源项目表格里的 Star 徽章是动态的，无需维护。
+  1. Star / Followers 徽章、开源项目表格里的 Star 均为 shields 动态数据，实时刷新，无需手动维护（Public Repos 因 shields 无用户级接口已移除）。
   2. 顶部横幅为动图 assets/banner.gif（960×208，42 帧，约 1.3MB），替换同名文件即可换图。
   3. 另有一套纯矢量版素材（assets/*.svg），改 src 可回退。
 -->
@@ -28,9 +28,8 @@
 
 我是羽师，从 Spring 生态的高并发与微服务出发，现在把 RAG、Agent 工作流做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
 
-[![Total Stars](https://img.shields.io/badge/Total%20Stars-67-2EE6A8?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
-[![Followers](https://img.shields.io/badge/Followers-41-4C8BF5?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=followers)
-[![Public Repos](https://img.shields.io/badge/Public%20Repos-13-8B949E?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
+[![Total Stars](https://img.shields.io/github/stars/yushi-javatoai?style=flat&label=Total%20Stars&color=2EE6A8&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/yushi-javatoai?style=flat&label=Followers&color=4C8BF5&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=followers)
 
 ## 最近在做：《企业级 RAG 知识库项目实战》
 
@@ -85,6 +84,10 @@
 <summary><strong>CSDN 综合热榜第 1 · 2.1w 热度（点击展开）</strong></summary>
 
 <br>
+
+<p align="center">
+  <img src="assets/csdn-hotlist.jpg" alt="CSDN 综合热榜第 1：架构大揭秘 单 Agent vs. 多 Agent" width="440">
+</p>
 
 </details>
 
