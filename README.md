@@ -98,7 +98,18 @@
 
 ## 写作
 
-**CSDN 300+ 篇 · 30 万+ 阅读**，全站热榜常驻，腾讯云专家博主。写 AI Agent 落地、RAG 实战和 Java 转 AI 的技术路径。
+**CSDN 300+ 篇 · 30 万+ 阅读**，腾讯云专家博主；《单 Agent vs. 多 Agent：你的 AI 团队该怎么搭》曾登 CSDN 综合热榜第 1。写 AI Agent 落地、RAG 实战和 Java 转 AI 的技术路径。
+
+<details>
+<summary><strong>CSDN 综合热榜第 1 · 2.1w 热度（点击展开）</strong></summary>
+
+<br>
+
+<p align="center">
+  <img src="assets/csdn-hotlist.png" alt="CSDN 综合热榜第 1：架构大揭秘 单 Agent vs. 多 Agent" width="560">
+</p>
+
+</details>
 
 [阅读 CSDN 博客 →](https://yushi-javatoai.blog.csdn.net)
 
