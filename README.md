@@ -56,10 +56,10 @@
 
 ## 开源项目
 
-| 项目 | Star | 简介 |
+| Project | GitHub | Intro |
 | --- | --- | --- |
-| [**agnes-harness-source-analysis**](https://github.com/yushi-javatoai/agnes-harness-source-analysis) | [![Stars](https://img.shields.io/github/stars/yushi-javatoai/agnes-harness-source-analysis?style=flat&color=1F2328&label=%E2%98%85)](https://github.com/yushi-javatoai/agnes-harness-source-analysis) | Agnes Harness 源码分析站点：70 个包、12 个核心模块、5 条关键流程的可追溯架构地图。React 18 + Vite + antd 6 + React Flow · TypeScript |
-| [**ai-web-ppt-maker**](https://github.com/yushi-javatoai/ai-web-ppt-maker) | [![Stars](https://img.shields.io/github/stars/yushi-javatoai/ai-web-ppt-maker?style=flat&color=1F2328&label=%E2%98%85)](https://github.com/yushi-javatoai/ai-web-ppt-maker) | AI 网页 PPT 生成器：把长文案流式拆解成多页网页 PPT，支持全屏演示、键盘翻页、多套主题与独立 HTML 导出 · JavaScript |
+| [agnes-harness-source-analysis](https://github.com/yushi-javatoai/agnes-harness-source-analysis) | [![](https://img.shields.io/github/stars/yushi-javatoai/agnes-harness-source-analysis?color=green&style=social)](https://github.com/yushi-javatoai/agnes-harness-source-analysis) | Agnes Harness 源码分析站点，70 个包、12 个核心模块、5 条关键流程的可追溯架构地图 |
+| [ai-web-ppt-maker](https://github.com/yushi-javatoai/ai-web-ppt-maker) | [![](https://img.shields.io/github/stars/yushi-javatoai/ai-web-ppt-maker?color=green&style=social)](https://github.com/yushi-javatoai/ai-web-ppt-maker) | AI 网页 PPT 生成器，粘贴长文案流式拆解为多页网页 PPT，支持全屏演示与独立 HTML 导出 |
 
 更多项目见 [Repositories](https://github.com/yushi-javatoai?tab=repositories)。
 
