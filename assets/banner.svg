@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" width="1600" height="400" role="img" aria-label="羽师 YUSHI 资深 AI Agent 工程师">
+  <defs>
+    <linearGradient id="b-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05080F"/>
+      <stop offset="0.42" stop-color="#0B3B31"/>
+      <stop offset="0.78" stop-color="#0E8A63"/>
+      <stop offset="1" stop-color="#2EE6A8"/>
+    </linearGradient>
+    <pattern id="b-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="b-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2EE6A8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2EE6A8" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="b-wave">
+      <rect width="1600" height="400" fill="#fff"/>
+      <path d="M0 336 C 170 312 300 292 470 300 C 660 309 760 340 960 338 C 1160 336 1290 300 1450 296 C 1520 294 1565 300 1600 306 L1600 400 L0 400 Z" fill="#000"/>
+    </mask>
+    <filter id="b-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.05"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <g mask="url(#b-wave)">
+    <rect width="1600" height="400" fill="url(#b-bg)"/>
+    <rect width="1600" height="400" fill="url(#b-grid)"/>
+    <ellipse cx="1180" cy="90" rx="520" ry="300" fill="url(#b-glow)"/>
+    <rect width="1600" height="400" filter="url(#b-grain)"/>
+  </g>
+
+  <text x="800" y="168" text-anchor="middle" fill="#F8FAFC"
+        font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,-apple-system,sans-serif"
+        font-size="80" font-weight="700" letter-spacing="2">羽师 · YUSHI</text>
+
+  <rect x="700" y="196" width="200" height="3" rx="1.5" fill="#2EE6A8"/>
+
+  <text x="800" y="256" text-anchor="middle" fill="#E8FFF6" fill-opacity="0.92"
+        font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,-apple-system,sans-serif"
+        font-size="28" font-weight="500" letter-spacing="3">资深 AI Agent 工程师 · Java 后端 · RAG 落地</text>
+</svg>

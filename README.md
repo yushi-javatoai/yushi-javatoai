@@ -1,13 +1,32 @@
 <!--
   维护提示
   1. 三个数据徽章为静态值（核对于 2026-12-01），Star / 粉丝数量变化后请手动更新下面的徽章链接。
-  2. 视觉素材：当前四张配图来自 MemeCub，后续换成项目真实截图时覆盖 assets/hero-photo.jpg、cover-agnes.jpg、cover-webppt.jpg、cover-pptgen.jpg 同名文件即可，README 无需改动。
+  2. 顶部横幅为自绘矢量图 assets/banner.svg（不依赖第三方图床）；三张项目封面来自 MemeCub，后续换成真实截图时覆盖 cover-agnes.jpg、cover-webppt.jpg、cover-pptgen.jpg 同名文件即可，README 无需改动。
   3. 另有一套纯矢量版素材（assets/*.svg），改 src 可回退。
 -->
 
-<img src="assets/hero-photo.jpg" alt="羽师：7 年 Java 后端，把 AI Agent 做成能落地的产品" width="100%">
+<div align="center">
 
-我是羽师，7 年 Java 后端工程师。从 Spring 生态的高并发与微服务出发，现在把 RAG、Agent 工作流做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
+<img src="assets/banner.svg" alt="羽师 YUSHI · 资深 AI Agent 工程师" width="100%" />
+
+### 资深 AI Agent 工程师
+
+### 7 年 Java 后端，专注企业级 RAG 与 Agent 工作流落地
+
+[![Blog](https://img.shields.io/badge/Blog-CSDN-D9271E?style=for-the-badge&logo=rss&logoColor=white)](https://yushi-javatoai.blog.csdn.net)
+[![WeChat](https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E7%8E%A9AI%E7%9A%84%E7%BE%BD%E5%B8%88-07C160?style=for-the-badge&logo=wechat&logoColor=white)](https://github.com/yushi-javatoai/yushi-javatoai#一起交流)
+[![GitHub](https://img.shields.io/badge/GitHub-yushi--javatoai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yushi-javatoai)
+[![Qoder](https://img.shields.io/badge/Qoder-yushi--coding-111827?style=for-the-badge&logo=code&logoColor=2EE6A8)](https://yushi-coding-7anq5v82xzf.qoder.zone)
+<!-- TODO: 下面三个为占位徽章，拿到主页链接后替换 href 与徽章文字 -->
+[![Zhihu](https://img.shields.io/badge/%E7%9F%A5%E4%B9%8E-%E5%BE%85%E8%A1%A5%E5%85%85-056DE8?style=for-the-badge&logo=zhihu&logoColor=white)](#)
+[![Bilibili](https://img.shields.io/badge/Bilibili-%E5%BE%85%E8%A1%A5%E5%85%85-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white)](#)
+[![X](https://img.shields.io/badge/X-%E5%BE%85%E8%A1%A5%E5%85%85-0F1419?style=for-the-badge&logo=x&logoColor=white)](#)
+
+</div>
+
+---
+
+我是羽师，从 Spring 生态的高并发与微服务出发，现在把 RAG、Agent 工作流做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
 
 [![Total Stars](https://img.shields.io/badge/Total%20Stars-38-2EE6A8?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
 [![Followers](https://img.shields.io/badge/Followers-11-4C8BF5?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=followers)
@@ -93,4 +112,4 @@
 - [Qoder 站点](https://yushi-coding-7anq5v82xzf.qoder.zone)
 - 微信：`javatoai17819112191`（添加请备注「GitHub」）
 
-<sub>配图素材来自 <a href="https://memecub.com">MemeCub</a>；首图 “cd reflection” by Ben Mortimer Photography，CC BY 2.0。项目封面待替换为真实截图。</sub>
+<sub>项目封面素材来自 <a href="https://memecub.com">MemeCub</a>，待替换为项目真实截图。</sub>
