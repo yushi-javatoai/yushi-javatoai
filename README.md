@@ -106,7 +106,7 @@
 <br>
 
 <p align="center">
-  <img src="assets/csdn-hotlist.png" alt="CSDN 综合热榜第 1：架构大揭秘 单 Agent vs. 多 Agent" width="560">
+  <img src="assets/csdn-hotlist.jpg" alt="CSDN 综合热榜第 1：架构大揭秘 单 Agent vs. 多 Agent" width="440">
 </p>
 
 </details>
