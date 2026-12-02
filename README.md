@@ -124,7 +124,7 @@
 
 ## 写作
 
-**CSDN 300+ 篇 · 30 万+ 阅读**，腾讯云专家博主；CSDN 综合热榜第1常驻嘉宾。写 AI Agent 落地、RAG 实战和 Java 转 AI 的技术路径。
+**CSDN 500+ 篇 · 60 万+ 阅读**，腾讯云专家博主；CSDN 综合热榜第1常驻嘉宾。写 AI Agent 落地、RAG 实战和 Java 转 AI 的技术路径。
 
 <details>
 <summary><strong>CSDN 综合热榜第 1 · 2.1w 热度（点击展开）</strong></summary>
