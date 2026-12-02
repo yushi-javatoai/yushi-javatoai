@@ -53,7 +53,7 @@
 | 训练与推理 | 预训练、SFT、强化学习、KV Cache、稀疏注意力、FlashAttention、MoE、模型蒸馏 |
 | 工程落地 | RAG 检索增强、Agent 工作流编排、向量检索与重排、Java / Spring 高并发服务 |
 
-**学习履历**：完整学完《AI 大模型学习：从向量到 Transformer》30 课 + 2 篇附录（[课程](https://www.xuanyuancode.com/ai-llm)）。不是背名词，而是从「向量」出发，亲手把梯度、词向量、RNN、注意力机制一路推导到 Transformer 与 MoE，每个技术都走了一遍「为什么被发明」的过程。
+**学习履历**：完整学完《AI 大模型学习：从向量到 Transformer》30 课 + 2 篇附录。不是背名词，而是从「向量」出发，亲手把梯度、词向量、RNN、注意力机制一路推导到 Transformer 与 MoE，每个技术都走了一遍「为什么被发明」的过程。
 
 ## 开源项目
 
@@ -79,16 +79,12 @@
 
 ## 写作
 
-**CSDN 300+ 篇 · 30 万+ 阅读**，腾讯云专家博主；《单 Agent vs. 多 Agent：你的 AI 团队该怎么搭》曾登 CSDN 综合热榜第 1。写 AI Agent 落地、RAG 实战和 Java 转 AI 的技术路径。
+**CSDN 300+ 篇 · 30 万+ 阅读**，腾讯云专家博主；CSDN 综合热榜第1常驻嘉宾。写 AI Agent 落地、RAG 实战和 Java 转 AI 的技术路径。
 
 <details>
 <summary><strong>CSDN 综合热榜第 1 · 2.1w 热度（点击展开）</strong></summary>
 
 <br>
-
-<p align="center">
-  <img src="assets/csdn-hotlist.jpg" alt="CSDN 综合热榜第 1：架构大揭秘 单 Agent vs. 多 Agent" width="440">
-</p>
 
 </details>
 
