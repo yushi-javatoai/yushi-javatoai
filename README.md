@@ -77,13 +77,11 @@
   </tr>
 </table>
 
-## 最近在做：《企业级 RAG 知识库项目实战》
+## 最近在做：AI 客服 Agent
 
-以 Java 为主栈，把 RAG 知识库从文档解析、切分、向量化、重排，一路做到接入 Agent 工作流，目标是一套企业敢直接上线的落地方案。系列连载更新在 CSDN，也同步到公众号【玩AI的羽师】。
+从零实现一套企业级电商客服 Agent：Agent 内核用 FastAPI + LangGraph，租户、权限、审计交给 Java / Spring 侧；支持多租户隔离与人工坐席协同。当前在做架构与骨架，设计文档与路线图在仓库里。
 
-[CSDN 专栏](https://yushi-javatoai.blog.csdn.net) · [公众号预告](#一起交流)
-
-<!-- TODO: 把上面的 CSDN 链接换成《企业级RAG知识库项目实战》专栏的真实链接 -->
+[查看项目 →](https://github.com/yushi-javatoai/manushelp)
 
 ## 简历
 
