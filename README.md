@@ -34,6 +34,49 @@
 [![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyushi-javatoai&query=%24.public_repos&label=Public%20Repos&color=8B949E&logo=github&logoColor=white&cacheSeconds=3600)](https://github.com/yushi-javatoai?tab=repositories)
 [![Profile Views](https://komarev.com/ghpvc/?username=yushi-javatoai&label=Profile%20Views&color=8B949E&style=flat)](https://github.com/yushi-javatoai)
 
+## 关注方向
+
+我关心技术系统如何变成可用产品，尤其是智能体与多模态创作工作流。
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>AI Agent</strong><br>
+      Productized agent capabilities, tool use, context engineering, and human-AI workflows.<br>
+      可产品化的智能体能力、工具调用、上下文工程与人机协作工作流。
+    </td>
+    <td width="50%">
+      <strong>Agent Architecture / 智能体架构</strong><br>
+      Runtime design, memory, retrieval, tool orchestration, and multi-agent collaboration.<br>
+      Runtime 设计、记忆、检索、工具编排与多智能体协作。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Full-stack Architecture / 全栈架构</strong><br>
+      Frontend architecture, backend services, data workflows, and engineering delivery.<br>
+      前端架构、后端服务、数据工作流与工程交付。
+    </td>
+    <td width="50%">
+      <strong>Product Thinking / 产品思考</strong><br>
+      Creation tools, independent products, developer experience, and real user workflows.<br>
+      创作工具、独立产品、开发者体验与真实用户工作流。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Multimodal Creation / 多模态创作</strong><br>
+      Video and image processing, multimodal creation workflows.<br>
+      视频与图像处理、多模态创作工作流。
+    </td>
+    <td width="50%">
+      <strong>Now Exploring / 正在探索</strong><br>
+      Moving agents from chat entry points toward systems that participate in architecture, engineering, content, and product decisions.<br>
+      把智能体从对话入口，推进到能参与架构、工程、内容与产品决策的系统。
+    </td>
+  </tr>
+</table>
+
 ## 最近在做：《企业级 RAG 知识库项目实战》
 
 以 Java 为主栈，把 RAG 知识库从文档解析、切分、向量化、重排，一路做到接入 Agent 工作流，目标是一套企业敢直接上线的落地方案。系列连载更新在 CSDN，也同步到公众号【玩AI的羽师】。
