@@ -1,6 +1,6 @@
 <!--
   维护提示
-  1. Total Stars / Followers / Public Repos / Profile Views 为动态数据，实时刷新；Total Forks 因 shields 没有用户级聚合接口，为静态值（核对于 2026-12-02 为 17），fork 数变化后请手动更新；开源项目表格里的 Star / Fork 徽章均为动态数据。
+  1. GitHub 数据徽章均为动态数据，受 shields / GitHub 图片代理缓存影响，更新最长约 30 分钟；Total Forks 因 shields 没有用户级聚合接口为静态值（核对于 2026-12-05 为 22），fork 数变化后请手动更新；开源项目表格里的 Star / Fork 为动态数据。
   2. 顶部横幅为动图 assets/banner.gif（960×208，42 帧，约 1.3MB），替换同名文件即可换图。
   3. 另有一套纯矢量版素材（assets/*.svg），改 src 可回退。
 -->
@@ -28,11 +28,11 @@
 
 我是羽师，从 Spring 生态的高并发与微服务出发，现在把 RAG、Agent 工作流做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
 
-[![Total Stars](https://img.shields.io/github/stars/yushi-javatoai?style=flat&label=Total%20Stars&color=2EE6A8&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
-[![Total Forks](https://img.shields.io/badge/Total%20Forks-17-F5A524?style=flat&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=repositories)
-[![Followers](https://img.shields.io/github/followers/yushi-javatoai?style=flat&label=Followers&color=4C8BF5&logo=github&logoColor=white)](https://github.com/yushi-javatoai?tab=followers)
-[![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyushi-javatoai&query=%24.public_repos&label=Public%20Repos&color=8B949E&logo=github&logoColor=white&cacheSeconds=3600)](https://github.com/yushi-javatoai?tab=repositories)
-[![Profile Views](https://komarev.com/ghpvc/?username=yushi-javatoai&label=Profile%20Views&color=8B949E&style=flat)](https://github.com/yushi-javatoai)
+[![Total Stars](https://img.shields.io/github/stars/yushi-javatoai?style=flat&label=Total%20Stars&color=2EE6A8&logo=github&logoColor=white&v=3)](https://github.com/yushi-javatoai?tab=repositories)
+[![Total Forks](https://img.shields.io/badge/Total%20Forks-22-F5A524?style=flat&logo=github&logoColor=white&v=3)](https://github.com/yushi-javatoai?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/yushi-javatoai?style=flat&label=Followers&color=4C8BF5&logo=github&logoColor=white&v=3)](https://github.com/yushi-javatoai?tab=followers)
+[![Public Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fyushi-javatoai&query=%24.public_repos&label=Public%20Repos&color=8B949E&logo=github&logoColor=white&cacheSeconds=3600&v=3)](https://github.com/yushi-javatoai?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=yushi-javatoai&label=Profile%20Views&color=8B949E&style=flat&v=3)](https://github.com/yushi-javatoai)
 
 ## 关注方向
 
@@ -102,9 +102,9 @@
 
 | Project | GitHub | Intro |
 | --- | --- | --- |
-| [agnes-harness-source-analysis](https://github.com/yushi-javatoai/agnes-harness-source-analysis) | [![](https://img.shields.io/github/stars/yushi-javatoai/agnes-harness-source-analysis?color=green&style=social)](https://github.com/yushi-javatoai/agnes-harness-source-analysis) [![](https://img.shields.io/github/forks/yushi-javatoai/agnes-harness-source-analysis?color=green&style=social)](https://github.com/yushi-javatoai/agnes-harness-source-analysis/network) | Agnes Harness 源码分析站点，70 个包、12 个核心模块、5 条关键流程的可追溯架构地图 |
-| [ai-web-ppt-maker](https://github.com/yushi-javatoai/ai-web-ppt-maker) | [![](https://img.shields.io/github/stars/yushi-javatoai/ai-web-ppt-maker?color=green&style=social)](https://github.com/yushi-javatoai/ai-web-ppt-maker) [![](https://img.shields.io/github/forks/yushi-javatoai/ai-web-ppt-maker?color=green&style=social)](https://github.com/yushi-javatoai/ai-web-ppt-maker/network) | AI 网页 PPT 生成器，粘贴长文案流式拆解为多页网页 PPT，支持全屏演示与独立 HTML 导出 |
-| [yuxi-source-analysis](https://github.com/yushi-javatoai/yuxi-source-analysis) | [![](https://img.shields.io/github/stars/yushi-javatoai/yuxi-source-analysis?color=green&style=social)](https://github.com/yushi-javatoai/yuxi-source-analysis) [![](https://img.shields.io/github/forks/yushi-javatoai/yuxi-source-analysis?color=green&style=social)](https://github.com/yushi-javatoai/yuxi-source-analysis/network) | Yuxi（企业智能体基座）源码分析站点，78,536 行源码拆成 13 节课程式架构课：48 个讲解站点、26 道自测题，Agent Runtime / MCP / Workdir 关键路径可回到源码核对 |
+| [agnes-harness-source-analysis](https://github.com/yushi-javatoai/agnes-harness-source-analysis) | [![](https://img.shields.io/github/stars/yushi-javatoai/agnes-harness-source-analysis?color=green&style=social&v=3)](https://github.com/yushi-javatoai/agnes-harness-source-analysis) [![](https://img.shields.io/github/forks/yushi-javatoai/agnes-harness-source-analysis?color=green&style=social&v=3)](https://github.com/yushi-javatoai/agnes-harness-source-analysis/network) | Agnes Harness 源码分析站点，70 个包、12 个核心模块、5 条关键流程的可追溯架构地图 |
+| [ai-web-ppt-maker](https://github.com/yushi-javatoai/ai-web-ppt-maker) | [![](https://img.shields.io/github/stars/yushi-javatoai/ai-web-ppt-maker?color=green&style=social&v=3)](https://github.com/yushi-javatoai/ai-web-ppt-maker) [![](https://img.shields.io/github/forks/yushi-javatoai/ai-web-ppt-maker?color=green&style=social&v=3)](https://github.com/yushi-javatoai/ai-web-ppt-maker/network) | AI 网页 PPT 生成器，粘贴长文案流式拆解为多页网页 PPT，支持全屏演示与独立 HTML 导出 |
+| [yuxi-source-analysis](https://github.com/yushi-javatoai/yuxi-source-analysis) | [![](https://img.shields.io/github/stars/yushi-javatoai/yuxi-source-analysis?color=green&style=social&v=3)](https://github.com/yushi-javatoai/yuxi-source-analysis) [![](https://img.shields.io/github/forks/yushi-javatoai/yuxi-source-analysis?color=green&style=social&v=3)](https://github.com/yushi-javatoai/yuxi-source-analysis/network) | Yuxi（企业智能体基座）源码分析站点，78,536 行源码拆成 13 节课程式架构课：48 个讲解站点、26 道自测题，Agent Runtime / MCP / Workdir 关键路径可回到源码核对 |
 
 更多项目见 [Repositories](https://github.com/yushi-javatoai?tab=repositories)。
 
