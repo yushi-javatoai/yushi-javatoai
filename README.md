@@ -11,7 +11,7 @@
 
 ### 资深 AI Agent 工程师
 
-### 5 年 Java 后端 · 3 年 AI Agent 全栈，专注企业级 RAG 与 Agent 工作流落地
+### 5 年 Java 后端 · 3 年 AI Agent 全栈，专注 AI Agent · 知识图谱 · 大模型应用
 
 [![Blog](https://img.shields.io/badge/Blog-CSDN-D9271E?style=for-the-badge&logo=rss&logoColor=white)](https://yushi-javatoai.blog.csdn.net)
 [![WeChat](https://img.shields.io/badge/%E5%85%AC%E4%BC%97%E5%8F%B7-%E7%8E%A9AI%E7%9A%84%E7%BE%BD%E5%B8%88-07C160?style=for-the-badge&logo=wechat&logoColor=white)](https://github.com/yushi-javatoai/yushi-javatoai#一起交流)
@@ -26,7 +26,7 @@
 
 ---
 
-我是羽师，从 Spring 生态的高并发与微服务出发，现在把 RAG、Agent 工作流做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
+我是羽师，从 Spring 生态的高并发与微服务出发，现在把 AI Agent、知识图谱与大模型应用做成企业能真正上线的产品；做过的事、踩过的坑，写成 CSDN 专栏和公众号文章。
 
 [![Total Stars](https://img.shields.io/github/stars/yushi-javatoai?style=flat&label=Total%20Stars&color=2EE6A8&logo=github&logoColor=white&v=3)](https://github.com/yushi-javatoai?tab=repositories)
 [![Total Forks](https://img.shields.io/badge/Total%20Forks-22-F5A524?style=flat&logo=github&logoColor=white&v=3)](https://github.com/yushi-javatoai?tab=repositories)
@@ -36,7 +36,7 @@
 
 ## 关注方向
 
-我关心技术系统如何变成可用产品，尤其是智能体与多模态创作工作流。
+我关心技术系统如何变成可用产品，尤其是 AI Agent、知识图谱、大模型应用与多模态创作工作流。
 
 <table>
   <tr>
@@ -49,6 +49,18 @@
       <strong>Agent Architecture / 智能体架构</strong><br>
       Runtime design, memory, retrieval, tool orchestration, and multi-agent collaboration.<br>
       Runtime 设计、记忆、检索、工具编排与多智能体协作。
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>Knowledge Graph / 知识图谱</strong><br>
+      Entity-relation modeling, graph construction, GraphRAG, and graph-based reasoning.<br>
+      实体关系建模、图谱构建、GraphRAG 与图推理应用。
+    </td>
+    <td width="50%">
+      <strong>LLM Applications / 大模型应用</strong><br>
+      Model selection, RAG, fine-tuning, evaluation, and production LLM applications.<br>
+      大模型选型、RAG、微调、评测与生产级应用落地。
     </td>
   </tr>
   <tr>
